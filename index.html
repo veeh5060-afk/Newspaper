@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+        PULSE MAGAZINE - Home Page
+        University Web Technology Assignment
+        This page demonstrates: HTML5 structure, semantic tags, 
+        responsive design, and modern magazine layout
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pulse Magazine - Your source for the latest stories in technology, culture, entertainment, and lifestyle.">
+    <meta name="keywords" content="magazine, news, technology, culture, entertainment, lifestyle">
+    <meta name="author" content="Pulse Magazine">
+    
+    <title>Veeh Magazine | Home</title>
+    
+    <!-- External CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts are imported via CSS -->
+</head>
+<body>
+    <!-- ============================================
+         HEADER SECTION
+         Fixed navigation with logo and menu links
+         ============================================ -->
+    <header class="header">
+        <div class="header-content">
+            <!-- Magazine Logo/Brand -->
+            <a href="index.html" class="logo">
+                VEEH<span>.</span>
+            </a>
+            
+            <!-- Hidden Checkbox -->
+            <input type="checkbox" id="nav-toggle" />
+
+            <!-- Hamburger Icon -->
+            <label for="nav-toggle" class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <!-- Main Navigation Menu -->
+            <nav class="nav">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="entertainment.html">Entertainment</a></li>
+                    <li><a href="multimedia.html">Multimedia</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================
+         HERO SECTION
+         Full-screen hero with background image and CTA
+         ============================================ -->
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1920&q=80');">
+        <div class="hero-content">
+            <h1 class="hero-title">Stories That Matter</h1>
+            <p class="hero-subtitle">
+                Discover compelling narratives, in-depth features, and the latest 
+                trends shaping our world. Welcome to Veeh Magazine.
+            </p>
+            <a href="features.html" class="btn btn-primary">Explore Stories</a>
+        </div>
+    </section>
+
+    <!-- ============================================
+         MAIN CONTENT AREA
+         Contains all page sections
+         ============================================ -->
+    <main>
+        <!-- Featured Article Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Story</h2>
+                
+                <!-- Featured Article with Image and Content Side by Side -->
+                <article class="featured-article">
+                    <img 
+                        src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80" 
+                        alt="AI Robot representing the future of artificial intelligence"
+                        class="featured-image"
+                    >
+                    <div class="featured-content">
+                        <span class="featured-category">Technology</span>
+                        <h3 class="featured-title">The Rise of Artificial Intelligence: Reshaping Our Future</h3>
+                        <p class="featured-excerpt">
+                            Artificial intelligence is no longer a distant dream but a present reality 
+                            transforming every aspect of our lives. From healthcare diagnostics to 
+                            creative endeavors, AI is pushing the boundaries of what we thought possible. 
+                            In this comprehensive feature, we explore how AI is reshaping industries, 
+                            the ethical considerations we must address, and what the future holds.
+                        </p>
+                        <a href="features.html" class="btn btn-primary">Read Full Story</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Latest Articles Grid Section -->
+        <section class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Latest Stories</h2>
+                
+                <!-- Responsive Card Grid using CSS Grid -->
+                <div class="cards-grid">
+                    <!-- Article Card 1 -->
+                    <article class="card animate-fade-in">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80" 
+                                alt="Team collaborating in modern workspace"
+                                class="card-image"
+                            >
+                            <span class="card-category">Business</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">The Future of Remote Work</h3>
+                            <p class="card-excerpt">
+                                How companies are adapting to the new normal and what it means for 
+                                the future of work culture.
+                            </p>
+                            <div class="card-meta">
+                                <span>By Sarah Johnson</span>
+                                <span>March 15, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 2 -->
+                    <article class="card animate-fade-in">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" 
+                                alt="Data visualization dashboard"
+                                class="card-image"
+                            >
+                            <span class="card-category">Tech</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Big Data Revolution</h3>
+                            <p class="card-excerpt">
+                                Understanding how data analytics is transforming decision-making 
+                                across industries worldwide.
+                            </p>
+                            <div class="card-meta">
+                                <span>By Michael Chen</span>
+                                <span>March 14, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 3 -->
+                    <article class="card animate-fade-in">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80" 
+                                alt="Concert stage with dramatic lighting"
+                                class="card-image"
+                            >
+                            <span class="card-category">Music</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Live Music Makes a Comeback</h3>
+                            <p class="card-excerpt">
+                                The resurgence of live concerts and how artists are connecting 
+                                with fans in new ways.
+                            </p>
+                            <div class="card-meta">
+                                <span>By Emma Davis</span>
+                                <span>March 13, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 4 -->
+                    <article class="card animate-fade-in">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" 
+                                alt="Beautiful mountain landscape at sunset"
+                                class="card-image"
+                            >
+                            <span class="card-category">Travel</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Hidden Gems of Lesotho</h3>
+                            <p class="card-excerpt">
+                                Discover off-the-beaten-path destinations that offer authentic 
+                                experiences away from tourist crowds.
+                            </p>
+                            <div class="card-meta">
+                                <span>By Alex Martinez</span>
+                                <span>March 12, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 5 -->
+                    <article class="card animate-fade-in">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80" 
+                                alt="Healthy food bowl with fresh ingredients"
+                                class="card-image"
+                            >
+                            <span class="card-category">Wellness</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Nutrition Science Breakthroughs</h3>
+                            <p class="card-excerpt">
+                                Latest research reveals surprising facts about diet and its impact 
+                                on mental health.
+                            </p>
+                            <div class="card-meta">
+                                <span>By Dr. Lisa Park</span>
+                                <span>March 11, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 6 -->
+                    <article class="card animate-fade-in">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" 
+                                alt="Electric car charging station"
+                                class="card-image"
+                            >
+                            <span class="card-category">Auto</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">The Electric Vehicle Revolution</h3>
+                            <p class="card-excerpt">
+                                How Tesla is reshaping the automotive industry and our approach 
+                                to sustainable transportation.
+                            </p>
+                            <div class="card-meta">
+                                <span>By James Wilson</span>
+                                <span>March 10, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Signup Section -->
+        <section class="section" style="background: linear-gradient(135deg, var(--color-primary), var(--color-secondary)); color: white;">
+            <div class="container text-center">
+                <h2 style="color: white;">Stay Updated</h2>
+                <p style="color: #ccc; max-width: 600px; margin: 0 auto var(--space-xl);">
+                    Subscribe to our newsletter and never miss a story. Get the latest 
+                    features, exclusive content, and more delivered straight to your inbox.
+                </p>
+                <a href="contact.html" class="btn btn-secondary">Subscribe Now</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER SECTION
+         Contains brand info, links, and social media
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <div class="footer-logo">VEEH<span>.</span></div>
+                    <p class="footer-description">
+                        Veeh Magazine brings you the stories that matter. We cover technology, 
+                        culture, entertainment, and lifestyle with depth and insight.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="entertainment.html">Entertainment</a></li>
+                        <li><a href="multimedia.html">Multimedia</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories -->
+                <div>
+                    <h4 class="footer-heading">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Technology</a></li>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Culture</a></li>
+                        <li><a href="#">Travel</a></li>
+                        <li><a href="#">Wellness</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li>123 Motimposo</li>
+                        <li>Maseru 100</li>
+                        <li>contact@veeh.co.ls</li>
+                        <li>+ (266) 5761 0300</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2026 Veeh Magazine. All rights reserved.</p>
+                <p>
+                    <a href="#">Privacy Policy</a> | 
+                    <a href="#">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

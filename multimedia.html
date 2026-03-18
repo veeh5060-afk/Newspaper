@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- 
+        PULSE MAGAZINE - Multimedia Page
+        Demonstrates: Embedded YouTube videos, responsive video containers,
+        image gallery with hover effects, and multimedia integration
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pulse Magazine Multimedia - Videos, photo galleries, and visual content showcasing the best in media.">
+    <meta name="keywords" content="multimedia, videos, photos, gallery, visual content">
+    <meta name="author" content="Pulse Magazine">
+    
+    <title>Multimedia | Veeh Magazine</title>
+    
+    <!-- External CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         HEADER SECTION
+         ============================================ -->
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                VEEH<span>.</span>
+            </a>
+            
+            <!-- Hidden Checkbox -->
+            <input type="checkbox" id="nav-toggle" />
+
+            <!-- Hamburger Icon -->
+            <label for="nav-toggle" class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            
+            <nav class="nav">
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="entertainment.html">Entertainment</a></li>
+                    <li><a href="multimedia.html" class="active">Multimedia</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================
+         PAGE HEADER
+         ============================================ -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Multimedia</h1>
+            <p class="page-subtitle">
+                Explore our collection of videos, photo essays, and visual stories. 
+                Immerse yourself in compelling multimedia content.
+            </p>
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Multimedia</span>
+            </nav>
+        </div>
+    </section>
+
+    <!-- ============================================
+         MAIN CONTENT
+         Videos and Image Gallery
+         ============================================ -->
+    <main>
+        <!-- Featured Videos Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Videos</h2>
+                
+                <!-- 
+                    VIDEO GRID
+                    Uses responsive grid layout for video cards
+                    Each video has a 16:9 aspect ratio container
+                -->
+                <div class="video-grid">
+                    <!-- Video Card 1 - YouTube Embed -->
+                    <article class="video-card">
+                        <div class="video-container">
+                            <!-- 
+                            <iframe 
+                                src="https://youtu.be/embed/-sB12gk9ESA?si=T7BVNSNRyN3X2Zii" 
+                                title="The Future of Technology - Documentary"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                            ></iframe>
+                                Embedded YouTube Video
+                                Using iframe with proper attributes for accessibility
+                                and security (allow, allowfullscreen)
+                                
+                            -->
+                            <iframe 
+                                width="560" 
+                                height="315" 
+                                src="https://www.youtube.com/embed/-sB12gk9ESA?si=Tixs7v-H8GBapT0y" 
+                                title="YouTube video player" 
+                                frameborder="0" 
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                            
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">The Future of Technology</h3>
+                            <p class="video-description">
+                                A comprehensive look at how emerging technologies are reshaping 
+                                our world, from AI to quantum computing.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Video Card 2 -->
+                    <article class="video-card">
+                        <div class="video-container">
+                            <iframe 
+                                src="https://www.youtube.com/embed/jNQXAC9IVRw" 
+                                title="Behind the Scenes - Creative Process"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Behind the Scenes</h3>
+                            <p class="video-description">
+                                Exclusive look at the creative process behind our most popular 
+                                feature stories and interviews.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Video Card 3 -->
+                    <article class="video-card">
+                        <div class="video-container">
+                            <iframe 
+                                src="https://www.youtube.com/embed/9bZkp7q19f0" 
+                                title="Global Culture Documentary"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Global Culture</h3>
+                            <p class="video-description">
+                                Exploring cultural phenomena that are connecting people across 
+                                borders and generations.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Video Card 4 -->
+                    <article class="video-card">
+                        <div class="video-container">
+                            <iframe 
+                                src="https://www.youtube.com/embed/kJQP7kiw5Fk" 
+                                title="Innovation Spotlight"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowfullscreen
+                            ></iframe>
+                        </div>
+                        <div class="video-info">
+                            <h3 class="video-title">Innovation Spotlight</h3>
+                            <p class="video-description">
+                                Highlighting breakthrough innovations and the entrepreneurs 
+                                who are changing the world.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Photo Gallery</h2>
+                <p class="text-center mb-2" style="color: var(--color-gray-600); max-width: 600px; margin-left: auto; margin-right: auto;">
+                    A curated collection of stunning photography from our contributors 
+                    around the world. Hover over images to see captions.
+                </p>
+                
+                <!-- 
+                    IMAGE GALLERY
+                    Responsive grid with hover overlay effects
+                    Shows caption on hover with smooth transition
+                -->
+                <div class="gallery">
+                    <!-- Gallery Item 1 -->
+                    <figure class="gallery-item">
+                        <img 
+                            src="https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?w=600&q=80" 
+                            alt="Northern lights over snowy mountains"
+                            class="gallery-image"
+                        >
+                        <figcaption class="gallery-overlay">
+                            <span class="gallery-caption">Aurora Borealis - Iceland</span>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 2 -->
+                    <figure class="gallery-item">
+                        <img 
+                            src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80" 
+                            alt="Misty mountain landscape at sunrise"
+                            class="gallery-image"
+                        >
+                        <figcaption class="gallery-overlay">
+                            <span class="gallery-caption">Misty Mountains - Colorado</span>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 3 -->
+                    <figure class="gallery-item">
+                        <img 
+                            src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80" 
+                            alt="Traditional Japanese temple with cherry blossoms"
+                            class="gallery-image"
+                        >
+                        <figcaption class="gallery-overlay">
+                            <span class="gallery-caption">Cherry Blossoms - Kyoto, Japan</span>
+                        </figcaption>
+                    </figure>
+
+                    <!-- Gallery Item 4 -->
+                    <figure class="gallery-item">
+                        <img 
+                            src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80" 
+                            alt="Aerial view of coastal cliffs"
+                            class="gallery-image"
+                        >
+                        <figcaption class="gallery-overlay">
+                            <span class="gallery-caption">Coastal Cliffs - Portugal</span>
+                        </figcaption>
+                    </figure>
+
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Podcast Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Featured Podcasts</h2>
+                
+                <div class="article-list">
+                    <!-- Podcast Episode 1 -->
+                    <article class="article-item">
+                        <img 
+                            src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600&q=80" 
+                            alt="Professional podcast microphone setup"
+                            class="article-image"
+                        >
+                        <div class="article-content">
+                            <span class="article-category">Podcast</span>
+                            <h3 class="article-title">The Pulse Interview: Tech Leaders Speak</h3>
+                            <p class="article-excerpt">
+                                In this episode, we sit down with leading tech executives to 
+                                discuss the future of innovation, the challenges of leadership, 
+                                and their vision for the next decade.
+                            </p>
+                            <div class="article-meta">
+                                <span>Episode 45</span>
+                                <span>52 min</span>
+                                <span>March 15, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Podcast Episode 2 -->
+                    <article class="article-item">
+                        <img 
+                            src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=600&q=80" 
+                            alt="Recording studio with audio equipment"
+                            class="article-image"
+                        >
+                        <div class="article-content">
+                            <span class="article-category">Podcast</span>
+                            <h3 class="article-title">Creative Minds: Artists on Their Process</h3>
+                            <p class="article-excerpt">
+                                Join us as we explore the creative process with renowned artists, 
+                                musicians, and filmmakers who share their inspirations and challenges.
+                            </p>
+                            <div class="article-meta">
+                                <span>Episode 44</span>
+                                <span>48 min</span>
+                                <span>March 8, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Podcast Episode 3 -->
+                    <article class="article-item">
+                        <img 
+                            src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&q=80" 
+                            alt="Music production studio"
+                            class="article-image"
+                        >
+                        <div class="article-content">
+                            <span class="article-category">Podcast</span>
+                            <h3 class="article-title">Sound Check: The Music Industry Today</h3>
+                            <p class="article-excerpt">
+                                A deep dive into the current state of the music industry, 
+                                from streaming economics to live performance trends and emerging artists.
+                            </p>
+                            <div class="article-meta">
+                                <span>Episode 43</span>
+                                <span>55 min</span>
+                                <span>March 1, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Essays Section -->
+        <section class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Photo Essays</h2>
+                
+                <div class="cards-grid">
+                    <article class="card">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&q=80" 
+                                alt="Traveler looking at world map"
+                                class="card-image"
+                            >
+                            <span class="card-category">Travel</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Around the World in 30 Days</h3>
+                            <p class="card-excerpt">
+                                A visual journey through 15 countries, capturing the diverse 
+                                cultures and landscapes of our planet.
+                            </p>
+                            <div class="card-meta">
+                                <span>42 Photos</span>
+                                <span>March 12, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&q=80" 
+                                alt="Urban architecture and city life"
+                                class="card-image"
+                            >
+                            <span class="card-category">Urban</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">City Stories: Urban Life</h3>
+                            <p class="card-excerpt">
+                                Documenting the rhythm and soul of metropolitan life across 
+                                major world cities.
+                            </p>
+                            <div class="card-meta">
+                                <span>38 Photos</span>
+                                <span>March 5, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-image-wrapper">
+                            <img 
+                                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600&q=80" 
+                                alt="Wildlife in natural habitat"
+                                class="card-image"
+                            >
+                            <span class="card-category">Nature</span>
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">Wildlife Wonders</h3>
+                            <p class="card-excerpt">
+                                Stunning wildlife photography from national parks and 
+                                protected areas worldwide.
+                            </p>
+                            <div class="card-meta">
+                                <span>55 Photos</span>
+                                <span>Feb 28, 2026</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============================================
+         FOOTER SECTION
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">VEEH<span>.</span></div>
+                    <p class="footer-description">
+                        Veeh Magazine brings you the stories that matter. We cover technology, 
+                        culture, entertainment, and lifestyle with depth and insight.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="entertainment.html">Entertainment</a></li>
+                        <li><a href="multimedia.html">Multimedia</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Technology</a></li>
+                        <li><a href="#">Business</a></li>
+                        <li><a href="#">Culture</a></li>
+                        <li><a href="#">Travel</a></li>
+                        <li><a href="#">Wellness</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li>123 Motimposo</li>
+                        <li>Maseru 100</li>
+                        <li>contact@veeh.co.ls</li>
+                        <li>+ (266) 5767 0300</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Veeh Magazine. All rights reserved.</p>
+                <p>
+                    <a href="#">Privacy Policy</a> | 
+                    <a href="#">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
